@@ -2,11 +2,10 @@
 
 most people know me as **alfazzy** (or just alfa). i'm a content creator and developer from south yorkshire, uk, and i've been in love with minecraft since forever.
 
-right now i'm an **apprentice IT support & software assistant at Gala Tent**, working through my level 3 digital support technician apprenticeship. content comes when it feels right, no pressure, just enjoying it. 🌸
+these days i'm building things and making videos. content comes when it feels right, no pressure, just enjoying it. 🌸
 
 ## what i'm up to
 
-- 🛠️ **day job:** IT support and internal software at Gala Tent, learning something new most weeks
 - 🎬 **content:** minecraft videos and shorts as [alfazzy](https://www.youtube.com/@alfazzy)
 - 🧪 **side projects:** small web apps and tools, mostly for friends, family and local businesses
 
